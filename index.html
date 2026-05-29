@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>RBM Driving School | Manual Driving Lessons in Manchester</title>
+<meta name="description" content="RBM Driving School offers professional manual driving lessons in Manchester for beginners, nervous learners, refresher courses, motorway lessons and intensive driving courses. Call 07549 500 333." />
+<meta name="keywords" content="driving school Manchester, manual driving lessons Manchester, intensive driving courses, motorway lessons, nervous learners, RBM Driving School" />
+<meta name="author" content="RBM Driving School" />
+<link rel="canonical" href="https://rbmdrivingschool.co.uk/" />
+<meta property="og:title" content="RBM Driving School | Manual Driving Lessons in Manchester" />
+<meta property="og:description" content="Professional manual driving lessons across Manchester. Beginners, nervous learners, refresher, motorway & intensive courses." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://rbmdrivingschool.co.uk/" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" href="logo.png" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        brand: { red: '#E10600', redDark: '#B30500', ink: '#0A0A0A' },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['"Space Grotesk"', 'Inter', 'sans-serif'],
+      },
+      boxShadow: {
+        soft: '0 10px 30px -10px rgba(0,0,0,0.15)',
+        ring: '0 0 0 4px rgba(225,6,0,0.15)',
+      },
+      keyframes: {
+        floaty: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-6px)' } },
+        fadeUp: { '0%': { opacity: 0, transform: 'translateY(16px)' }, '100%': { opacity: 1, transform: 'translateY(0)' } },
+      },
+      animation: {
+        floaty: 'floaty 3s ease-in-out infinite',
+        fadeUp: 'fadeUp 0.7s ease-out both',
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+  .font-display { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.02em; }
+  .grad-dark { background: radial-gradient(1200px 600px at 80% -10%, rgba(225,6,0,0.18), transparent 60%), linear-gradient(180deg, #0a0a0a 0%, #111 100%); }
+  .grad-red { background: linear-gradient(135deg, #E10600 0%, #B30500 100%); }
+  .card-hover { transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }
+  .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -20px rgba(0,0,0,0.25); }
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+  .marquee { mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+</style>
+</head>
+<body class="bg-white text-brand-ink">
+
+<!-- Top bar -->
+<div class="hidden md:block bg-black text-white text-xs">
+  <div class="max-w-7xl mx-auto px-6 py-2 flex justify-between">
+    <div class="flex gap-6">
+      <span>★ 5.0 Rated by 200+ students</span>
+      <span>DVSA Approved Instructor</span>
+      <span>Serving all of Greater Manchester</span>
+    </div>
+    <div class="flex gap-4">
+      <a href="https://instagram.com/RBMDrivingSchool" class="hover:text-brand-red transition">@RBMDrivingSchool</a>
+    </div>
+  </div>
+</div>
+
+<!-- Nav -->
+<header id="nav" class="sticky top-0 z-40 bg-white/85 backdrop-blur border-b border-black/5 transition">
+  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-2">
+      <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-black text-white">
+        <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 4v6M4 12h6M14 12h6M12 14v6"/></svg>
+      </span>
+      <div class="leading-tight">
+        <div class="font-display font-bold text-lg">RBM <span class="text-brand-red">|</span> Driving School</div>
+        <div class="text-[10px] uppercase tracking-widest text-black/60">Manchester · Manual Lessons</div>
+      </div>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+      <a href="#about" class="hover:text-brand-red transition">About</a>
+      <a href="#services" class="hover:text-brand-red transition">Services</a>
+      <a href="#areas" class="hover:text-brand-red transition">Areas</a>
+      <a href="#gallery" class="hover:text-brand-red transition">Pass Gallery</a>
+      <a href="#pricing" class="hover:text-brand-red transition">Pricing</a>
+      <a href="#faqs" class="hover:text-brand-red transition">FAQs</a>
+      <a href="#contact" class="hover:text-brand-red transition">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:07549500333" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black text-white text-sm font-semibold hover:bg-brand-red transition">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A18 18 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        07549 500 333
+      </a>
+      <button id="navBtn" class="lg:hidden p-2 rounded-md border border-black/10" aria-label="Menu">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-black/5 bg-white">
+    <div class="px-6 py-4 flex flex-col gap-3 text-sm font-medium">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#areas">Areas</a>
+      <a href="#gallery">Pass Gallery</a><a href="#pricing">Pricing</a><a href="#faqs">FAQs</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="relative grad-dark text-white overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.05]" style="background-image: linear-gradient(rgba(255,255,255,.4) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.4) 1px, transparent 1px); background-size: 40px 40px;"></div>
+  <div class="max-w-7xl mx-auto px-6 py-20 lg:py-28 grid lg:grid-cols-12 gap-12 items-center relative">
+    <div class="lg:col-span-7 animate-fadeUp">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/10 text-xs uppercase tracking-widest">
+        <span class="w-2 h-2 rounded-full bg-brand-red"></span> Now booking · Manchester
+      </span>
+      <h1 class="font-display font-extrabold text-5xl md:text-6xl lg:text-7xl mt-6 leading-[1.02]">
+        RBM Driving<br/>School<span class="text-brand-red">.</span>
+      </h1>
+      <p class="font-display text-2xl md:text-3xl mt-4 text-white/90">Manual Driving Lessons in Manchester</p>
+      <p class="mt-6 text-white/70 max-w-xl leading-relaxed">
+        Professional manual driving lessons for beginners, nervous learners, refresher students, motorway lessons and intensive driving courses across Greater Manchester. Pass confidently with a calm, patient, DVSA‑approved instructor.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full grad-red text-white font-semibold hover:scale-[1.02] transition shadow-soft">Book Lessons →</a>
+        <a href="tel:07549500333" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-black font-semibold hover:bg-white/90 transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A18 18 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          Call 07549 500 333
+        </a>
+        <a href="https://wa.me/447549500333?text=Hi%20RBM%20Driving%20School%2C%20I%20would%20like%20to%20book%20driving%20lessons." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#25D366] text-white font-semibold hover:bg-[#1ebd5b] transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.4 17l-1.4 5 5.1-1.3A11 11 0 1 0 20.5 3.5zM12 20a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.3.6-1 .1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3a2 2 0 0 0-.7 1.5c0 .9.7 1.8.8 2 .1.1 1.5 2.4 3.7 3.4 1.4.6 2 .6 2.7.5.4-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="mt-10 grid grid-cols-3 gap-4 max-w-md">
+        <div><div class="font-display text-3xl font-bold">200+</div><div class="text-xs text-white/60 uppercase tracking-widest">Test Passes</div></div>
+        <div><div class="font-display text-3xl font-bold">10+</div><div class="text-xs text-white/60 uppercase tracking-widest">Years Exp.</div></div>
+        <div><div class="font-display text-3xl font-bold">5.0★</div><div class="text-xs text-white/60 uppercase tracking-widest">Rated</div></div>
+      </div>
+    </div>
+    <div class="lg:col-span-5 relative">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl ring-1 ring-white/10">
+        <img src="hero.jpg" alt="RBM driving instructor teaching a manual lesson in Manchester" class="w-full h-[480px] object-cover" />
+        <div class="absolute bottom-4 left-4 right-4 bg-white/95 text-black rounded-2xl p-4 flex items-center gap-3">
+          <div class="w-10 h-10 grad-red rounded-full flex items-center justify-center text-white font-bold">L</div>
+          <div>
+            <div class="text-sm font-semibold">First lesson offer</div>
+            <div class="text-xs text-black/60">Block book 10 hours & save up to £40</div>
+          </div>
+          <a href="#pricing" class="ml-auto text-xs font-semibold text-brand-red hover:underline">View →</a>
+        </div>
+      </div>
+      <div class="absolute -top-4 -left-4 w-24 h-24 grad-red rounded-2xl rotate-[-8deg] flex items-center justify-center font-display font-bold text-white text-3xl shadow-soft animate-floaty">L</div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="border-y border-black/5 bg-black/[0.02]">
+  <div class="max-w-7xl mx-auto px-6 py-6 marquee overflow-hidden">
+    <div class="flex items-center justify-around gap-10 text-sm text-black/60 font-medium whitespace-nowrap">
+      <span>✓ DVSA Approved</span><span>✓ Fully Insured Manual Car</span><span>✓ Female & Male Friendly</span>
+      <span>✓ Patient & Calm Instructor</span><span>✓ Pick‑up & Drop‑off</span><span>✓ Pass Plus Available</span>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-24">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-5 reveal">
+      <div class="relative">
+        <img src="instructor.jpg" alt="RBM Driving School instructor" class="rounded-3xl shadow-soft" />
+        <div class="absolute -bottom-6 -right-6 bg-black text-white rounded-2xl p-5 max-w-[220px] shadow-soft">
+          <div class="font-display text-2xl font-bold">10+ yrs</div>
+          <div class="text-xs text-white/60 uppercase tracking-widest mt-1">Helping Manchester drivers pass</div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-7 reveal">
+      <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">About RBM</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-3">Calm, patient, and built around you.</h2>
+      <p class="mt-5 text-black/70 leading-relaxed">
+        Hi, I'm the instructor behind RBM Driving School — a fully qualified, DVSA‑approved manual driving instructor based in Manchester. I've helped hundreds of learners go from nervous first‑timers to confident, independent drivers.
+      </p>
+      <p class="mt-3 text-black/70 leading-relaxed">
+        Every lesson is structured around your pace, your goals, and the test centre you're working towards. No shouting, no judgement — just clear, friendly teaching that gets results.
+      </p>
+      <div class="mt-8 grid sm:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl border border-black/10"><div class="font-display text-2xl font-bold text-brand-red">98%</div><div class="text-sm text-black/60 mt-1">First‑time pass support</div></div>
+        <div class="p-5 rounded-2xl border border-black/10"><div class="font-display text-2xl font-bold text-brand-red">1:1</div><div class="text-sm text-black/60 mt-1">Personalised lessons</div></div>
+        <div class="p-5 rounded-2xl border border-black/10"><div class="font-display text-2xl font-bold text-brand-red">7‑days</div><div class="text-sm text-black/60 mt-1">Flexible availability</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-24 bg-black/[0.02]">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="max-w-2xl reveal">
+      <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">Services</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-3">Lessons tailored to every learner.</h2>
+      <p class="mt-4 text-black/60">From your very first lesson to motorway confidence — we've got every stage covered.</p>
+    </div>
+    <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- card template -->
+      <div class="reveal card-hover p-7 rounded-3xl bg-white border border-black/10">
+        <div class="w-12 h-12 rounded-xl grad-red text-white flex items-center justify-center mb-5"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3 class="font-display text-xl font-bold">Manual Driving Lessons</h3>
+        <p class="mt-2 text-black/60 text-sm leading-relaxed">Master the clutch, gears and biting point with structured one‑to‑one tuition that builds proper habits from day one.</p>
+      </div>
+      <div class="reveal card-hover p-7 rounded-3xl bg-white border border-black/10">
+        <div class="w-12 h-12 rounded-xl grad-red text-white flex items-center justify-center mb-5"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3 class="font-display text-xl font-bold">Nervous Learners</h3>
+        <p class="mt-2 text-black/60 text-sm leading-relaxed">A calm, judgement‑free environment for anxious or hesitant drivers. We move at your pace until you feel in full control.</p>
+      </div>
+      <div class="reveal card-hover p-7 rounded-3xl bg-white border border-black/10">
+        <div class="w-12 h-12 rounded-xl grad-red text-white flex items-center justify-center mb-5"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+        <h3 class="font-display text-xl font-bold">Intensive Courses</h3>
+        <p class="mt-2 text-black/60 text-sm leading-relaxed">Fast‑track packages from 20–40 hours, ideal if you want to pass quickly. Test booking guidance included.</p>
+      </div>
+      <div class="reveal card-hover p-7 rounded-3xl bg-white border border-black/10">
+        <div class="w-12 h-12 rounded-xl grad-red text-white flex items-center justify-center mb-5"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 12l4-4M3 12l4 4M21 12l-4-4M21 12l-4 4"/></svg></div>
+        <h3 class="font-display text-xl font-bold">Motorway Lessons</h3>
+        <p class="mt-2 text-black/60 text-sm leading-relaxed">Build real motorway confidence — joining, lane discipline, smart‑motorway rules and safe overtaking.</p>
+      </div>
+      <div class="reveal card-hover p-7 rounded-3xl bg-white border border-black/10">
+        <div class="w-12 h-12 rounded-xl grad-red text-white flex items-center justify-center mb-5"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></div>
+        <h3 class="font-display text-xl font-bold">Refresher Lessons</h3>
+        <p class="mt-2 text-black/60 text-sm leading-relaxed">Already passed but out of practice? Brush up on skills, motorway driving or city centre navigation in just a few hours.</p>
+      </div>
+      <div class="reveal card-hover p-7 rounded-3xl bg-brand-ink text-white">
+        <div class="w-12 h-12 rounded-xl bg-white text-brand-red flex items-center justify-center mb-5 font-display font-bold">L</div>
+        <h3 class="font-display text-xl font-bold">Pass Plus & Test Prep</h3>
+        <p class="mt-2 text-white/70 text-sm leading-relaxed">Mock tests, theory support and Pass Plus certification so you walk into test day prepared and confident.</p>
+        <a href="#contact" class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-brand-red">Enquire →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Areas + Test centres -->
+<section id="areas" class="py-24">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12">
+    <div class="reveal">
+      <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">Areas We Cover</span>
+      <h2 class="font-display text-4xl font-bold mt-3">Across Greater Manchester</h2>
+      <p class="mt-4 text-black/60">Pick‑up and drop‑off available across these areas:</p>
+      <div class="mt-6 flex flex-wrap gap-2">
+        <!-- areas chips -->
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Manchester City</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Cheetham Hill</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Longsight</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Rusholme</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Levenshulme</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Gorton</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Old Trafford</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Stretford</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Salford</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Eccles</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Prestwich</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Whitefield</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Bury</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Oldham</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Rochdale</span>
+        <span class="px-4 py-2 rounded-full bg-black/5 border border-black/10 text-sm hover:bg-brand-red hover:text-white transition">Trafford</span>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">Test Centres We Cover</span>
+      <h2 class="font-display text-4xl font-bold mt-3">Know your routes</h2>
+      <p class="mt-4 text-black/60">We train and test from every major Manchester test centre:</p>
+      <ul class="mt-6 space-y-3">
+        <li class="flex items-center gap-3 p-4 rounded-2xl border border-black/10 card-hover"><span class="w-2 h-2 rounded-full bg-brand-red"></span><span class="font-semibold">Manchester Cheetham Hill</span><span class="ml-auto text-xs text-black/50">Test Centre</span></li>
+        <li class="flex items-center gap-3 p-4 rounded-2xl border border-black/10 card-hover"><span class="w-2 h-2 rounded-full bg-brand-red"></span><span class="font-semibold">Manchester West Didsbury</span><span class="ml-auto text-xs text-black/50">Test Centre</span></li>
+        <li class="flex items-center gap-3 p-4 rounded-2xl border border-black/10 card-hover"><span class="w-2 h-2 rounded-full bg-brand-red"></span><span class="font-semibold">Bredbury (Stockport)</span><span class="ml-auto text-xs text-black/50">Test Centre</span></li>
+        <li class="flex items-center gap-3 p-4 rounded-2xl border border-black/10 card-hover"><span class="w-2 h-2 rounded-full bg-brand-red"></span><span class="font-semibold">Bury Test Centre</span><span class="ml-auto text-xs text-black/50">Test Centre</span></li>
+        <li class="flex items-center gap-3 p-4 rounded-2xl border border-black/10 card-hover"><span class="w-2 h-2 rounded-full bg-brand-red"></span><span class="font-semibold">Sale Test Centre</span><span class="ml-auto text-xs text-black/50">Test Centre</span></li>
+        <li class="flex items-center gap-3 p-4 rounded-2xl border border-black/10 card-hover"><span class="w-2 h-2 rounded-full bg-brand-red"></span><span class="font-semibold">Failsworth (Oldham)</span><span class="ml-auto text-xs text-black/50">Test Centre</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Pass gallery -->
+<section id="gallery" class="py-24 bg-black text-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex flex-wrap items-end justify-between gap-6 reveal">
+      <div>
+        <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">Pass Gallery</span>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mt-3">Real students. Real passes.</h2>
+      </div>
+      <a href="https://instagram.com/RBMDrivingSchool" target="_blank" rel="noopener" class="text-sm font-semibold text-white/80 hover:text-brand-red transition">See more on Instagram →</a>
+    </div>
+    <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4">
+      <figure class="reveal relative rounded-2xl overflow-hidden group">
+        <img src="pass1.jpg" alt="Student passed driving test" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy"/>
+        <figcaption class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent"><div class="font-semibold">Ahmed</div><div class="text-xs text-white/70">Passed 1st time · Cheetham Hill</div></figcaption>
+      </figure>
+      <figure class="reveal relative rounded-2xl overflow-hidden group">
+        <img src="pass2.jpg" alt="Student passed driving test" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy"/>
+        <figcaption class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent"><div class="font-semibold">Sarah</div><div class="text-xs text-white/70">Passed · West Didsbury</div></figcaption>
+      </figure>
+      <figure class="reveal relative rounded-2xl overflow-hidden group">
+        <img src="pass3.jpg" alt="Student passed driving test" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy"/>
+        <figcaption class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent"><div class="font-semibold">Daniel</div><div class="text-xs text-white/70">Intensive course · Bury</div></figcaption>
+      </figure>
+      <figure class="reveal relative rounded-2xl overflow-hidden group">
+        <img src="pass4.jpg" alt="Student passed driving test" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" loading="lazy"/>
+        <figcaption class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent"><div class="font-semibold">Aisha</div><div class="text-xs text-white/70">Nervous learner · Sale</div></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="max-w-2xl reveal">
+      <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">Testimonials</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-3">Rated 5.0 by Manchester learners.</h2>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <article class="reveal p-7 rounded-3xl border border-black/10 card-hover">
+        <div class="text-brand-red text-lg">★★★★★</div>
+        <p class="mt-4 text-black/70 leading-relaxed">"Honestly the best instructor in Manchester. I was a complete beginner and passed first time after 30 hours. Super patient and calm."</p>
+        <div class="mt-6 flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-black text-white grid place-items-center font-bold">A</div><div><div class="font-semibold text-sm">Aisha K.</div><div class="text-xs text-black/50">Sale Test Centre</div></div></div>
+      </article>
+      <article class="reveal p-7 rounded-3xl border border-black/10 card-hover">
+        <div class="text-brand-red text-lg">★★★★★</div>
+        <p class="mt-4 text-black/70 leading-relaxed">"Had a really bad experience with my last instructor and was so nervous. RBM completely changed that — passed with only 2 minors."</p>
+        <div class="mt-6 flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-black text-white grid place-items-center font-bold">D</div><div><div class="font-semibold text-sm">Daniel R.</div><div class="text-xs text-black/50">Cheetham Hill</div></div></div>
+      </article>
+      <article class="reveal p-7 rounded-3xl border border-black/10 card-hover">
+        <div class="text-brand-red text-lg">★★★★★</div>
+        <p class="mt-4 text-black/70 leading-relaxed">"Took the 30‑hour intensive course before uni and passed in 3 weeks. Cars are spotless and the lessons are genuinely fun."</p>
+        <div class="mt-6 flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-black text-white grid place-items-center font-bold">S</div><div><div class="font-semibold text-sm">Sarah M.</div><div class="text-xs text-black/50">Bury Test Centre</div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing" class="py-24 bg-black/[0.02]">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="max-w-2xl reveal">
+      <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">Pricing</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-3">Simple, honest pricing.</h2>
+      <p class="mt-4 text-black/60">Block book to save. All lessons include pick‑up and drop‑off across Manchester.</p>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <div class="reveal p-8 rounded-3xl bg-white border border-black/10 card-hover">
+        <div class="text-xs uppercase tracking-widest text-black/50 font-bold">Single Lesson</div>
+        <div class="mt-3 font-display text-5xl font-bold">£38<span class="text-base text-black/40 font-medium">/hr</span></div>
+        <p class="mt-2 text-sm text-black/60">Pay as you go. Perfect to try us out.</p>
+        <ul class="mt-6 space-y-2 text-sm text-black/70">
+          <li>✓ 1 hour manual lesson</li><li>✓ Pick‑up & drop‑off</li><li>✓ Lesson plan included</li>
+        </ul>
+        <a href="#contact" class="mt-8 block text-center px-5 py-3 rounded-full bg-black text-white font-semibold hover:bg-brand-red transition">Book now</a>
+      </div>
+      <div class="reveal p-8 rounded-3xl bg-brand-ink text-white card-hover relative ring-2 ring-brand-red">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 grad-red text-white text-xs px-3 py-1 rounded-full font-bold uppercase tracking-widest">Most Popular</div>
+        <div class="text-xs uppercase tracking-widest text-white/60 font-bold">10 Hour Block</div>
+        <div class="mt-3 font-display text-5xl font-bold">£340</div>
+        <p class="mt-2 text-sm text-white/60">Save £40 vs single lessons.</p>
+        <ul class="mt-6 space-y-2 text-sm text-white/80">
+          <li>✓ 10 hours of manual lessons</li><li>✓ Free mock test</li><li>✓ Theory test support</li><li>✓ Priority booking slots</li>
+        </ul>
+        <a href="#contact" class="mt-8 block text-center px-5 py-3 rounded-full bg-white text-black font-semibold hover:bg-brand-red hover:text-white transition">Book now</a>
+      </div>
+      <div class="reveal p-8 rounded-3xl bg-white border border-black/10 card-hover">
+        <div class="text-xs uppercase tracking-widest text-black/50 font-bold">Intensive Course</div>
+        <div class="mt-3 font-display text-5xl font-bold">£999<span class="text-base text-black/40 font-medium">/30hr</span></div>
+        <p class="mt-2 text-sm text-black/60">Pass fast — typically within 2–4 weeks.</p>
+        <ul class="mt-6 space-y-2 text-sm text-black/70">
+          <li>✓ 30 hours of intensive training</li><li>✓ Practical test slot included</li><li>✓ Pre‑test mock</li><li>✓ Pass Plus discount</li>
+        </ul>
+        <a href="#contact" class="mt-8 block text-center px-5 py-3 rounded-full bg-black text-white font-semibold hover:bg-brand-red transition">Enquire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQs -->
+<section id="faqs" class="py-24">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="reveal text-center">
+      <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">FAQs</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-3">Frequently asked questions</h2>
+    </div>
+    <div class="mt-12 space-y-3" id="faqList">
+      <details class="reveal group p-6 rounded-2xl border border-black/10 bg-white card-hover">
+        <summary class="cursor-pointer flex justify-between items-center font-semibold">How many lessons will I need before my test?<span class="text-brand-red group-open:rotate-45 transition">＋</span></summary>
+        <p class="mt-3 text-black/60 text-sm">The DVSA recommends around 45 hours of lessons plus 22 hours of private practice. Most of our learners pass between 25–40 hours.</p>
+      </details>
+      <details class="reveal group p-6 rounded-2xl border border-black/10 bg-white card-hover">
+        <summary class="cursor-pointer flex justify-between items-center font-semibold">Do you teach automatic as well as manual?<span class="text-brand-red group-open:rotate-45 transition">＋</span></summary>
+        <p class="mt-3 text-black/60 text-sm">RBM specialises in manual driving lessons — it gives you a full licence so you can drive any car.</p>
+      </details>
+      <details class="reveal group p-6 rounded-2xl border border-black/10 bg-white card-hover">
+        <summary class="cursor-pointer flex justify-between items-center font-semibold">Can you pick me up from home, work or college?<span class="text-brand-red group-open:rotate-45 transition">＋</span></summary>
+        <p class="mt-3 text-black/60 text-sm">Yes. Free pick‑up and drop‑off is included anywhere in our covered Manchester areas.</p>
+      </details>
+      <details class="reveal group p-6 rounded-2xl border border-black/10 bg-white card-hover">
+        <summary class="cursor-pointer flex justify-between items-center font-semibold">Do you offer intensive driving courses?<span class="text-brand-red group-open:rotate-45 transition">＋</span></summary>
+        <p class="mt-3 text-black/60 text-sm">Absolutely — choose from 20, 30 or 40‑hour intensive packages. We'll help you book a fast test date too.</p>
+      </details>
+      <details class="reveal group p-6 rounded-2xl border border-black/10 bg-white card-hover">
+        <summary class="cursor-pointer flex justify-between items-center font-semibold">What if I'm a nervous driver?<span class="text-brand-red group-open:rotate-45 transition">＋</span></summary>
+        <p class="mt-3 text-black/60 text-sm">You're in the right place. We're known for our calm, patient approach with nervous and anxious learners — we go entirely at your pace.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / CTA -->
+<section id="contact" class="py-24 grad-dark text-white">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <span class="text-xs uppercase tracking-[0.25em] text-brand-red font-bold">Contact</span>
+      <h2 class="font-display text-4xl md:text-5xl font-bold mt-3">Ready to book your first lesson?</h2>
+      <p class="mt-4 text-white/70 max-w-lg">Call, text or WhatsApp — we usually reply within an hour. Lessons available 7 days a week across Manchester.</p>
+      <div class="mt-8 space-y-4">
+        <a href="tel:07549500333" class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-red transition">
+          <div class="w-12 h-12 rounded-xl grad-red flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A18 18 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></div>
+          <div><div class="text-xs text-white/60 uppercase tracking-widest">Phone</div><div class="font-display text-xl font-bold">07549 500 333</div></div>
+        </a>
+        <a href="https://wa.me/447549500333?text=Hi%20RBM%20Driving%20School%2C%20I%20would%20like%20to%20book%20driving%20lessons." target="_blank" rel="noopener" class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-[#25D366] transition">
+          <div class="w-12 h-12 rounded-xl bg-[#25D366] flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.4 17l-1.4 5 5.1-1.3A11 11 0 1 0 20.5 3.5z"/></svg></div>
+          <div><div class="text-xs text-white/60 uppercase tracking-widest">WhatsApp</div><div class="font-display text-xl font-bold">Chat with us</div></div>
+        </a>
+        <a href="https://rbmdrivingschool.co.uk" class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10 hover:border-brand-red transition">
+          <div class="w-12 h-12 rounded-xl bg-white text-black flex items-center justify-center font-display font-bold">W</div>
+          <div><div class="text-xs text-white/60 uppercase tracking-widest">Website</div><div class="font-display text-xl font-bold">rbmdrivingschool.co.uk</div></div>
+        </a>
+      </div>
+      <div class="mt-8 flex gap-3">
+        <a href="https://instagram.com/RBMDrivingSchool" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-brand-red transition flex items-center justify-center" aria-label="Instagram">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://tiktok.com/@RBMDrivingSchool" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-brand-red transition flex items-center justify-center" aria-label="TikTok">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.4 2.3 1.9 4 4 4v3c-1.5 0-3-.4-4-1.2V15a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3V3h3z"/></svg>
+        </a>
+        <a href="https://facebook.com/RBMDrivingSchool" target="_blank" rel="noopener" class="w-11 h-11 rounded-full bg-white/10 hover:bg-brand-red transition flex items-center justify-center" aria-label="Facebook">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M13 22v-8h3l1-4h-4V7.5c0-1.1.4-2 2-2h2V2h-3c-3 0-5 1.8-5 5v3H6v4h3v8h4z"/></svg>
+        </a>
+      </div>
+    </div>
+    <form class="reveal bg-white text-black rounded-3xl p-8 shadow-2xl" onsubmit="handleBooking(event)">
+      <h3 class="font-display text-2xl font-bold">Request a callback</h3>
+      <p class="text-sm text-black/60 mt-1">Fill in your details and we'll be in touch.</p>
+      <div class="mt-5 grid sm:grid-cols-2 gap-4">
+        <input required type="text" name="name" placeholder="Full name" class="px-4 py-3 rounded-xl border border-black/10 focus:border-brand-red focus:ring-4 focus:ring-brand-red/15 outline-none"/>
+        <input required type="tel" name="phone" placeholder="Phone number" class="px-4 py-3 rounded-xl border border-black/10 focus:border-brand-red focus:ring-4 focus:ring-brand-red/15 outline-none"/>
+      </div>
+      <input type="text" name="area" placeholder="Postcode / area in Manchester" class="mt-4 w-full px-4 py-3 rounded-xl border border-black/10 focus:border-brand-red focus:ring-4 focus:ring-brand-red/15 outline-none"/>
+      <select name="service" class="mt-4 w-full px-4 py-3 rounded-xl border border-black/10 focus:border-brand-red focus:ring-4 focus:ring-brand-red/15 outline-none">
+        <option>Manual driving lessons</option><option>Intensive course</option><option>Refresher lessons</option>
+        <option>Motorway lessons</option><option>Nervous learner support</option>
+      </select>
+      <textarea name="msg" placeholder="Anything we should know?" rows="3" class="mt-4 w-full px-4 py-3 rounded-xl border border-black/10 focus:border-brand-red focus:ring-4 focus:ring-brand-red/15 outline-none"></textarea>
+      <button class="mt-5 w-full grad-red text-white font-semibold py-3.5 rounded-full hover:scale-[1.01] transition">Request callback</button>
+      <p class="text-[11px] text-black/40 mt-3 text-center">By submitting, you agree to be contacted about your enquiry.</p>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-white/70 text-sm">
+  <div class="max-w-7xl mx-auto px-6 py-12 grid md:grid-cols-4 gap-8">
+    <div>
+      <div class="flex items-center gap-2 text-white">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white text-black"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/></svg></span>
+        <span class="font-display font-bold">RBM Driving School</span>
+      </div>
+      <p class="mt-4">Manual driving lessons across Manchester. Patient, professional, and built around you.</p>
+    </div>
+    <div>
+      <div class="text-white font-semibold mb-3">Explore</div>
+      <ul class="space-y-2"><li><a href="#about" class="hover:text-brand-red">About</a></li><li><a href="#services" class="hover:text-brand-red">Services</a></li><li><a href="#pricing" class="hover:text-brand-red">Pricing</a></li><li><a href="#faqs" class="hover:text-brand-red">FAQs</a></li></ul>
+    </div>
+    <div>
+      <div class="text-white font-semibold mb-3">Contact</div>
+      <ul class="space-y-2"><li><a href="tel:07549500333" class="hover:text-brand-red">07549 500 333</a></li><li><a href="https://rbmdrivingschool.co.uk" class="hover:text-brand-red">rbmdrivingschool.co.uk</a></li><li>Greater Manchester, UK</li></ul>
+    </div>
+    <div>
+      <div class="text-white font-semibold mb-3">Follow</div>
+      <ul class="space-y-2"><li><a href="https://instagram.com/RBMDrivingSchool" class="hover:text-brand-red">Instagram @RBMDrivingSchool</a></li><li><a href="https://tiktok.com/@RBMDrivingSchool" class="hover:text-brand-red">TikTok @RBMDrivingSchool</a></li><li><a href="https://facebook.com/RBMDrivingSchool" class="hover:text-brand-red">Facebook @RBMDrivingSchool</a></li></ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap justify-between gap-3 text-xs text-white/50">
+      <div>© <span id="yr"></span> RBM Driving School. All rights reserved.</div>
+      <div>Designed for Manchester learners · DVSA Approved Instructor</div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/447549500333?text=Hi%20RBM%20Driving%20School%2C%20I%20would%20like%20to%20book%20driving%20lessons." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+   class="fixed bottom-6 right-6 z-50 grad-red text-white rounded-full shadow-2xl pl-4 pr-5 py-3 flex items-center gap-2 hover:scale-105 transition animate-floaty">
+  <span class="w-9 h-9 rounded-full bg-white text-[#25D366] flex items-center justify-center">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.4 17l-1.4 5 5.1-1.3A11 11 0 1 0 20.5 3.5z"/></svg>
+  </span>
+  <span class="font-semibold text-sm hidden sm:inline">WhatsApp Us</span>
+</a>
+
+<script>
+  // Year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // Mobile nav
+  const btn = document.getElementById('navBtn'), menu = document.getElementById('mobileMenu');
+  btn?.addEventListener('click', () => menu.classList.toggle('hidden'));
+  menu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+  // Sticky nav style on scroll
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => {
+    if (scrollY > 10) nav.classList.add('shadow-soft'); else nav.classList.remove('shadow-soft');
+  });
+  // Reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // Booking form -> WhatsApp
+  function handleBooking(e){
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const text = `Hi RBM Driving School, I would like to book driving lessons.%0A%0AName: ${encodeURIComponent(f.get('name'))}%0APhone: ${encodeURIComponent(f.get('phone'))}%0AArea: ${encodeURIComponent(f.get('area')||'')}%0AService: ${encodeURIComponent(f.get('service'))}%0AMessage: ${encodeURIComponent(f.get('msg')||'')}`;
+    window.open(`https://wa.me/447549500333?text=${text}`, '_blank');
+  }
+</script>
+
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DrivingSchool",
+  "name": "RBM Driving School",
+  "url": "https://rbmdrivingschool.co.uk",
+  "telephone": "+44 7549 500333",
+  "areaServed": "Manchester, UK",
+  "image": "https://rbmdrivingschool.co.uk/hero.jpg",
+  "sameAs": [
+    "https://instagram.com/RBMDrivingSchool",
+    "https://tiktok.com/@RBMDrivingSchool",
+    "https://facebook.com/RBMDrivingSchool"
+  ],
+  "address": { "@type": "PostalAddress", "addressLocality": "Manchester", "addressCountry": "GB" }
+}
+</script>
+</body>
+</html>
